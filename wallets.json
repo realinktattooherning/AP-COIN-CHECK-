@@ -1,0 +1,21 @@
+{
+ "updated": "2026-12-05T16:38:41.096Z",
+ "method": "first 25 buyers of recent pump.fun runners (≥$1M, ≤30 days), still trading in the last 30 days, not bots",
+ "runners": [
+  {
+   "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
+   "sym": "QI",
+   "mc": 2507632,
+   "ok": false,
+   "err": "HTTP 404"
+  },
+  {
+   "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+   "sym": "QAURA",
+   "mc": 2042253,
+   "ok": false,
+   "err": "HTTP 404"
+  }
+ ],
+ "wallets": []
+}
