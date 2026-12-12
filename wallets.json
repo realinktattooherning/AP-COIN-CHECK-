@@ -1,0 +1,28 @@
+{
+ "updated": "2026-12-12T17:00:06.819Z",
+ "method": "first 25 buyers of recent pump.fun runners (≥$1M, ≤30 days), still trading in the last 30 days, not bots",
+ "runners": [
+  {
+   "mint": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+   "sym": "CALYPSO",
+   "mc": 1700167,
+   "ok": false,
+   "err": "HTTP 404"
+  },
+  {
+   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+   "sym": "TWO",
+   "mc": 1340996,
+   "ok": false,
+   "err": "HTTP 404"
+  },
+  {
+   "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+   "sym": "BEAT",
+   "mc": 1165616,
+   "ok": false,
+   "err": "HTTP 404"
+  }
+ ],
+ "wallets": []
+}
